@@ -1,0 +1,10 @@
+/.backend-upstream/
+**/.gradle/
+**/.idea/
+**/.kotlin/
+**/local.properties
+**/build/
+**/node_modules/
+**/.env
+**/.env.*
+!**/.env.example
