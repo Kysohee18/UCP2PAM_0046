@@ -1,4 +1,4 @@
-# Log Prompt AI TernakKU
+# DokumentasiPrompting_0046
 
 **Mata kuliah:** PAM
 **Kelas:** D
