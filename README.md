@@ -21,4 +21,5 @@ Sesi disimpan di memori selama proses aplikasi aktif. Pengguna masuk kembali set
 
 ## Pengumpulan
 
-Repositori publik `UCP2PAM_0046` memiliki branch `main` untuk aplikasi Kotlin dan branch `backend` untuk REST API. Catatan penggunaan AI dikumpulkan di `docs/dokumentasi-prompt.md` sebelum dipindahkan ke Word untuk MyKlass. Tenggat kelas D adalah 10 Desember 2026 pukul 21.00 WIB.
+Repositori publik `UCP2PAM_0046` memiliki branch `main` untuk aplikasi Kotlin dan branch `backend` untuk REST API. Sesuai Ketentuan UCP 2 PAM 2026, lampirkan prompt AI dalam dokumen Word dan kumpulkan melalui MyKlass. File Markdown merupakan catatan kerja untuk menyiapkan lampiran Word. Tenggat kelas D adalah 10 Desember 2026 pukul 21.00 WIB.
+
